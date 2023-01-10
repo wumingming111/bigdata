@@ -43,6 +43,7 @@
 ```
 git clone https://gitee.com/iGaoWei/big-data-view.git
 ```
+与数据交互可使用[smartchart](https://gitee.com/smartchart/smartchart)
 
 2.GitHub直接克隆下载，使用浏览器访问静态页面即可。
 ```
