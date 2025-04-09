@@ -52,7 +52,7 @@ git clone https://github.com/iGaoWei/BigDataView.git
 
 4.扫描下方微信小程序码，获取下载地址
 
-<img src="https://gitee.com/iGaoWei/big-data-view/raw/master/preview/%E6%9B%B4%E5%A4%9A%E5%86%85%E5%AE%B9%E5%85%B3%E6%B3%A8%E5%85%AC%E4%BC%97%E5%8F%B7.gif" width="90%" onerror="this.src='https://gitee.com/iGaoWei/big-data-view/raw/master/preview/%E6%9B%B4%E5%A4%9A%E5%86%85%E5%AE%B9%E5%85%B3%E6%B3%A8%E5%85%AC%E4%BC%97%E5%8F%B7.gif'" />
+<img src="https://jsd.onmicrosoft.cn/gh/iGaoWei/codercdn@master/question/20240715/2024071504404229838.png" width="30%" onerror="this.src='https://cdn.jsdelivr.net/gh/iGaoWei/codercdn@master/question/20240715/2024071504404229838.png'" />
 </p>
 
 
@@ -422,6 +422,11 @@ git clone https://github.com/iGaoWei/BigDataView.git
 ##### 116 学生综合成绩评价系统大屏 [在线预览](https://igaowei.github.io/BigDataView/web/110%20崇明观测站/index.html)
 <img src="https://gitee.com/iGaoWei/big-data-view/raw/master/gif/116.png" onerror="this.src='https://gitee.com/iGaoWei/big-data-view/raw/master/gif/更多内容关注公众号.gif'" width="100%" />
 
+##### 117 上海市图书馆大屏看板 [在线预览](https://igaowei.github.io/BigDataView/web/110%20崇明观测站/index.html)
+<img src="https://gitee.com/iGaoWei/big-data-view/raw/master/gif/117.jpg" onerror="this.src='https://gitee.com/iGaoWei/big-data-view/raw/master/gif/更多内容关注公众号.gif'" width="100%" />
+
+##### 118 云南全域智慧旅游智慧中心 [在线预览](https://igaowei.github.io/BigDataView/web/118%20旅游智慧中心/index.html)
+<img src="https://gitee.com/iGaoWei/big-data-view/raw/master/gif/118.jpg" onerror="this.src='https://gitee.com/iGaoWei/big-data-view/raw/master/gif/更多内容关注公众号.gif'" width="100%" />
 
 #### 温馨提示：更多模板陆续更新中
 
